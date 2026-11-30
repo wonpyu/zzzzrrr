@@ -1,14 +1,14 @@
 {
   "success": true,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "countries": 70,
   "songs": [
     {
       "country": "Argentina",
-      "rank": 1,
-      "movement": "+3",
+      "rank": 2,
+      "movement": "-1",
       "peakRank": 1,
-      "appearances": 2,
+      "appearances": 3,
       "track": "Who",
       "artist": "Jimin",
       "album": "MUSE",
@@ -19,24 +19,10 @@
     },
     {
       "country": "Argentina",
-      "rank": 13,
-      "movement": "RE",
-      "peakRank": 13,
-      "appearances": 1,
-      "track": "Who (Funky Remix)",
-      "artist": "Jimin",
-      "album": "MUSE (WANDER ver.)",
-      "image": "https://cdn-images.dzcdn.net/images/cover/ecafd55ae21783c046627e875610e419/250x250-000000-80-0-0.jpg",
-      "deezerId": 2897225821,
-      "playlistId": "1279119721",
-      "link": "https://www.deezer.com/track/2897225821"
-    },
-    {
-      "country": "Argentina",
-      "rank": 17,
-      "movement": "+23",
+      "rank": 75,
+      "movement": "-58",
       "peakRank": 17,
-      "appearances": 2,
+      "appearances": 3,
       "track": "Be Mine",
       "artist": "Jimin",
       "album": "MUSE",
@@ -47,10 +33,10 @@
     },
     {
       "country": "Japan",
-      "rank": 23,
-      "movement": "RE",
+      "rank": 79,
+      "movement": "-56",
       "peakRank": 23,
-      "appearances": 1,
+      "appearances": 2,
       "track": "Who",
       "artist": "Jimin",
       "album": "MUSE",
@@ -58,20 +44,6 @@
       "deezerId": 2892682582,
       "playlistId": "1362508955",
       "link": "https://www.deezer.com/track/2892682582"
-    },
-    {
-      "country": "Argentina",
-      "rank": 50,
-      "movement": "NE",
-      "peakRank": 50,
-      "appearances": 1,
-      "track": "Who (Beautiful Mind Remix)",
-      "artist": "Jimin",
-      "album": "Who (Remixes)",
-      "image": "https://cdn-images.dzcdn.net/images/cover/30488f9ac4ea7f65cd50d9258df342f1/250x250-000000-80-0-0.jpg",
-      "deezerId": 2897231991,
-      "playlistId": "1279119721",
-      "link": "https://www.deezer.com/track/2897231991"
     }
   ]
 }
