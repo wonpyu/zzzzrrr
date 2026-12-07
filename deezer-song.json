@@ -1,14 +1,14 @@
 {
   "success": true,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "countries": 70,
   "songs": [
     {
       "country": "Argentina",
-      "rank": 7,
-      "movement": "-5",
+      "rank": 3,
+      "movement": "+4",
       "peakRank": 2,
-      "appearances": 6,
+      "appearances": 7,
       "track": "Who",
       "artist": "Jimin",
       "album": "MUSE",
@@ -16,6 +16,62 @@
       "deezerId": 2893833601,
       "playlistId": "1279119721",
       "link": "https://www.deezer.com/track/2893833601"
+    },
+    {
+      "country": "Argentina",
+      "rank": 33,
+      "movement": "RE",
+      "peakRank": 33,
+      "appearances": 1,
+      "track": "Like Crazy",
+      "artist": "Jimin",
+      "album": "FACE",
+      "image": "https://cdn-images.dzcdn.net/images/cover/b9b40708dc92c1116ceaa1efa7d1c688/250x250-000000-80-0-0.jpg",
+      "deezerId": 2203061907,
+      "playlistId": "1279119721",
+      "link": "https://www.deezer.com/track/2203061907"
+    },
+    {
+      "country": "Argentina",
+      "rank": 34,
+      "movement": "RE",
+      "peakRank": 34,
+      "appearances": 1,
+      "track": "Be Mine",
+      "artist": "Jimin",
+      "album": "MUSE",
+      "image": "https://cdn-images.dzcdn.net/images/cover/7c653cf9471ae173c46a704d7433bd68/250x250-000000-80-0-0.jpg",
+      "deezerId": 2893833591,
+      "playlistId": "1279119721",
+      "link": "https://www.deezer.com/track/2893833591"
+    },
+    {
+      "country": "Argentina",
+      "rank": 65,
+      "movement": "RE",
+      "peakRank": 65,
+      "appearances": 1,
+      "track": "Closer Than This",
+      "artist": "Jimin",
+      "album": "Closer Than This",
+      "image": "https://cdn-images.dzcdn.net/images/cover/62d81143d9ce2b3aa4d25eca7b051e56/250x250-000000-80-0-0.jpg",
+      "deezerId": 2592844192,
+      "playlistId": "1279119721",
+      "link": "https://www.deezer.com/track/2592844192"
+    },
+    {
+      "country": "Japan",
+      "rank": 85,
+      "movement": "RE",
+      "peakRank": 85,
+      "appearances": 1,
+      "track": "Who",
+      "artist": "Jimin",
+      "album": "MUSE",
+      "image": "https://cdn-images.dzcdn.net/images/cover/15755e94c94456c6a693768cc2ae30c3/250x250-000000-80-0-0.jpg",
+      "deezerId": 2892682582,
+      "playlistId": "1362508955",
+      "link": "https://www.deezer.com/track/2892682582"
     }
   ]
 }
